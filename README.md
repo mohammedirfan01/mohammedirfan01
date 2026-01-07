@@ -7,11 +7,13 @@ I enjoy turning complex ideas into simple user experiences and building apps tha
 ---
 
 ## 🛠 Tech Stack
-- React, Vite
+- React, Vite, Next.js
 - JavaScript (ES6+)
 - React Router
-- Tailwind CSS
+- Redux, Context
+- Tailwind CSS, Bootstrap
 - Git & GitHub
+- React Native
 
 ---
 
@@ -21,15 +23,17 @@ A service marketplace where:
 - Clients can discover and book services
 - Partners can manage services through dashboards
 - Role-based protected routes control access
+- Clean architecture with reusable components and scalable patterns
+
 
 **Tech used:** React, React Router, Tailwind CSS  
-👉 Check out the pinned repository below 👇
-
+👉 Pinned on my profile — check it out
+ 
 ---
 
 ## 🧠 What I Care About
 - Clean folder structure
-- Reusable components
+- Reusable, maintainable components
 - Readable code
 - Real-world patterns (auth, routing, roles)
 
@@ -37,4 +41,3 @@ A service marketplace where:
 
 ## 📫 Contact
 - GitHub: https://github.com/mohammedirfan01
-- LinkedIn: (add when ready)
